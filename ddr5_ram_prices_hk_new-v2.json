@@ -1,0 +1,174 @@
+[
+  {
+    "name": "Crucial DDR5-5600 CL46 8GB (1x8GB)",
+    "price_avg": 1150
+  },
+  {
+    "name": "Kingston ValueRAM DDR5-5600 CL46 8GB (1x8GB)",
+    "price_avg": 1268
+  },
+  {
+    "name": "ADATA DDR5-5600 CL46 8GB SODIMM (1x8GB)",
+    "price_avg": 1180
+  },
+  {
+    "name": "Kingston ValueRAM DDR5-5600 CL46 8GB SODIMM (1x8GB)",
+    "price_avg": 1199
+  },
+  {
+    "name": "Crucial DDR5-5600 CL46 8GB SODIMM (1x8GB)",
+    "price_avg": 950
+  },
+  {
+    "name": "Kingston DDR5-5600 CL46 8GB (1x8GB)",
+    "price_avg": 1352
+  },
+  {
+    "name": "SK Hynix DDR5-5600 CL46 8GB (1x8GB)",
+    "price_avg": 1149
+  },
+  {
+    "name": "Kingston ValueRAM DDR5-6400 CL52 8GB (1x8GB)",
+    "price_avg": 1933
+  },
+  {
+    "name": "SK Hynix DDR5-4800 CL40 8GB (1x8GB)",
+    "price_avg": 964
+  },
+  {
+    "name": "Samsung DDR5-5600 CL46 8GB SODIMM (1x8GB)",
+    "price_avg": 964
+  },
+  {
+    "name": "SK Hynix DDR5-5600 CL46 8GB (1x8GB)",
+    "price_avg": 1475
+  },
+  {
+    "name": "Kingston FURY Beast DDR5-5600 CL40 8GB (1x8GB)",
+    "price_avg": 1911
+  },
+  {
+    "name": "ADATA XPG Lancer Blade DDR5-5600 CL46 32GB (2x16GB)",
+    "price_avg": 3699
+  },
+  {
+    "name": "Kingston FURY Beast RGB DDR5-6000 CL30 32GB (2x16GB)",
+    "price_avg": 5223
+  },
+  {
+    "name": "Klevv Bolt V DDR5-6000 CL28 32GB (2x16GB)",
+    "price_avg": 4400
+  },
+  {
+    "name": "Kingston FURY Beast RGB DDR5-6000 CL30 32GB (2x16GB)",
+    "price_avg": 4299
+  },
+  {
+    "name": "Kingston FURY Beast RGB DDR5-6000 CL30 32GB (2x16GB)",
+    "price_avg": 5988
+  },
+  {
+    "name": "Corsair Vengeance DDR5-6000 CL30 32GB (2x16GB)",
+    "price_avg": 4590
+  },
+  {
+    "name": "Corsair Vengeance RGB DDR5-6000 CL30 32GB (2x16GB)",
+    "price_avg": 5010
+  },
+  {
+    "name": "ADATA XPG Lancer RGB DDR5-6000 CL30 32GB (2x16GB)",
+    "price_avg": 3916
+  },
+  {
+    "name": "Corsair Vengeance LPX DDR5-6400 CL36 32GB (2x16GB)",
+    "price_avg": 3600
+  },
+  {
+    "name": "Corsair Vengeance RGB DDR5-6400 CL32 32GB (2x16GB)",
+    "price_avg": 4598
+  },
+  {
+    "name": "Acer Predator Hermes RGB DDR5-6400 CL32 32GB (2x16GB)",
+    "price_avg": 4299
+  },
+  {
+    "name": "Corsair Vengeance DDR5-6400 CL32 32GB (2x16GB)",
+    "price_avg": 4400
+  },
+  {
+    "name": "Kingston FURY Beast DDR5-6400 CL32 32GB (2x16GB)",
+    "price_avg": 6786
+  },
+  {
+    "name": "Kingston FURY Beast DDR5-6000 CL36 32GB (2x16GB)",
+    "price_avg": 4779
+  },
+  {
+    "name": "Crucial Pro DDR5-5600 CL46 32GB (2x16GB)",
+    "price_avg": 4889
+  },
+  {
+    "name": "Kingston FURY Beast RGB DDR5-6000 CL30 64GB (2x32GB)",
+    "price_avg": 10770
+  },
+  {
+    "name": "G.SKILL Trident Z5 Neo RGB DDR5-6000 CL36 64GB (2x32GB)",
+    "price_avg": 8999
+  },
+  {
+    "name": "ADATA XPG Lancer Blade RGB DDR5-6000 CL30 64GB (2x32GB)",
+    "price_avg": 9499
+  },
+  {
+    "name": "Kingston FURY Beast DDR5-6000 CL30 64GB (2x32GB)",
+    "price_avg": 10800
+  },
+  {
+    "name": "Corsair Vengeance LPX DDR5-6000 CL30 64GB (2x32GB)",
+    "price_avg": 9680
+  },
+  {
+    "name": "ADATA XPG Lancer RGB DDR5-6000 CL30 64GB (2x32GB)",
+    "price_avg": 8599
+  },
+  {
+    "name": "Corsair Vengeance RGB DDR5-6000 CL40 64GB (2x32GB)",
+    "price_avg": 8080
+  },
+  {
+    "name": "Corsair Vengeance RGB DDR5-8400 48GB (2x24GB)",
+    "price_avg": 5250
+  },
+  {
+    "name": "Corsair Vengeance RGB DDR5-8000 CL38 48GB (2x24GB)",
+    "price_avg": 5099
+  },
+  {
+    "name": "G.SKILL Trident Z5 RGB DDR5-8200 CL40 48GB (2x24GB)",
+    "price_avg": 9350
+  },
+  {
+    "name": "Kingston FURY Beast DDR5-6000 CL36 16GB (1x16GB)",
+    "price_avg": 3390
+  },
+  {
+    "name": "Crucial DDR5-5600 CL46 16GB (1x16GB)",
+    "price_avg": 1999
+  },
+  {
+    "name": "Lexar Ares RGB DDR5-6000 CL30 16GB (1x16GB)",
+    "price_avg": 2499
+  },
+  {
+    "name": "Crucial DDR5-4800 CL40 16GB SODIMM",
+    "price_avg": 2656
+  },
+  {
+    "name": "Kingston ValueRAM DDR5-4800 CL40 16GB SODIMM",
+    "price_avg": 2585
+  },
+  {
+    "name": "Corsair Vengeance DDR5-5200 CL40 16GB (2x8GB)",
+    "price_avg": 4271
+  }
+]
