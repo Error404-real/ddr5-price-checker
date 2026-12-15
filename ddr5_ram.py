@@ -101,8 +101,7 @@ class Ram:
     def price_lookup(self):
         listings = self.all_ram_prices()
         if not listings:
-            print("no listings found")
-            return None
+            return f"No valid listings"
         speed1 = str(self.speed)
         cl1 = str(self.CL)
         size1 = str(self.size)
@@ -125,8 +124,7 @@ class Ram:
         if not valid: 
             return (f"No valid DDR5 listings found")
         prices = [i["price_avg"] for i in valid]
-        for j in valid:
-            f"{j['name']} ${j['price_avg']}"
+
         end = f"{len(valid)} listings found.\n Cheapest price is {min(prices)}.\n Most expensive price is {max(prices)}\n{'\n'.join(f'{j["name"]} ${j["price_avg"]}' for j in valid)}"
         return end
 
