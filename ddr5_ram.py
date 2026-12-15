@@ -1,18 +1,16 @@
-#I love ddr5 ram i love coding i love vscode i love python
-#TODO 
-#1. for line 17-28 make the validation check cleaner by creating a helper function in Ram class
-#\2. def price_lookup(self) <---- it will return a price from all_ram_price that suits the inputted Speed,CL,Size done
-#3. use tkinter to make a gui window
+"""
+I love ddr5 ram i love coding i love vscode i love python
+TODO 
+\1. hi lol
+\2. def price_lookup(self) <---- it will return a price from all_ram_price that suits the inputted Speed,CL,Size done
+\3. use tkinter to make a gui window
+"""
 
-
+#Backend
 from bs4 import BeautifulSoup
-from tkinter import *
-from tkinter import ttk 
 import re
 import sys
-import os
 import requests
-import time
 import json
 
 
@@ -45,7 +43,7 @@ class Ram:
         #Note:
         #For this function, the original intended work is to retrieve live data from price.com.hk
         #But due to certain circumstances, the function was implemented insuccessfully
-        #In the code below, in the try block and below, all code will be ran without being able to extract data
+        #In the code below, in the try block and below, all code will be ran without being able to extract usable data
         #Causing the list "hits" be empty, so all returned value will be from the backup file "ddr5_ram_prices_hk_new-vs.json"(from 4-12-2026)
         #All code are not removed to show the intended implementation
 
@@ -125,20 +123,71 @@ class Ram:
                 ):
                 valid.append(item)
         if not valid: 
-            print("No valid DDR5 listings found")
-            return None
+            return (f"No valid DDR5 listings found")
         prices = [i["price_avg"] for i in valid]
-        print(f"{len(valid)} listings found.")
-        print(f"Cheapest price is {min(prices)}. Most expensive price is {max(prices)}")
         for j in valid:
-            print(f"{j['name']} ${j['price_avg']}")
+            f"{j['name']} ${j['price_avg']}"
+        end = f"{len(valid)} listings found.\n Cheapest price is {min(prices)}.\n Most expensive price is {max(prices)}\n{'\n'.join(f'{j["name"]} ${j["price_avg"]}' for j in valid)}"
+        return end
+
+#GUI
+import tkinter as tk
+from tkinter import ttk
+sp = cl = size = 0
+def gui():
+
+    def call():
+        sp_ = str(speed_gui.get()) 
+        cl_ = str(cl_gui.get())
+        size_ = str(size_gui.get())
+        try:
+            ram1 = Ram(sp_,cl_,size_)
+        except ValueError:
+            clear()
+            summary.set("Invalid inputs")
+            return
+        results = ram1.price_lookup()
+        summary.set(results)
+
+    def clear():
+        speed_gui.set("")
+        cl_gui.set("")
+        size_gui.set("")
+        summary.set("")
+
+    root = tk.Tk()
+    speed_gui = tk.StringVar()
+    cl_gui = tk.StringVar()
+    size_gui = tk.StringVar()
+    summary = tk.StringVar()
+
+    root.geometry("475x500")
+    root.configure(bg="#121212")
+    root.columnconfigure(0, weight=1)
+    root.rowconfigure(0,weight=1)
+
+    frm = tk.Frame(root,padx=10,pady=10,bg="#121212")
+    frm.columnconfigure(0,weight=1,uniform="column")
+    frm.columnconfigure(1,weight=1,uniform="column")
+    frm.columnconfigure(2,weight=1,uniform="column")
+    frm.grid(sticky="nsew")
+    
+    tk.Label(frm,text="DDR5 Ram Price Lookup",bg="#121212",fg="#E5E7EB",font=("Segoe UI", 15, "bold")).grid(column=0,row=0,sticky="ew",columnspan=3,padx=3,pady=3)
+    tk.Label(frm,text="Speed('XXXX MT/s')",bg="#121212",fg="#E5E7EB",font=("Segoe UI", 10)).grid(column=0,row=1,sticky="ew")
+    tk.Entry(frm,textvariable=speed_gui,bg="#3B82F6",fg="#FFFFFF",font=("Segoe UI", 11)).grid(column=0,row=2,sticky="ew",padx=4) 
+    tk.Label(frm,text="CL (CAS Latency) ('CLXX')",bg="#121212",fg="#E5E7EB",font=("Segoe UI", 10)).grid(column=1,row=1,sticky="ew")
+    tk.Entry(frm,textvariable=cl_gui,bg="#3B82F6",fg="#FFFFFF",font=("Segoe UI", 11)).grid(column=1,row=2,sticky="ew",padx=4)
+    tk.Label(frm,text="Storage Size(XX GB)",bg="#121212",fg="#E5E7EB",font=("Segoe UI", 10)).grid(column=2,row=1,sticky="ew")
+    tk.Entry(frm,textvariable=size_gui,bg="#3B82F6",fg="#FFFFFF",font=("Segoe UI", 11)).grid(column=2,row=2,sticky="ew",padx=4)
+    tk.Button(frm,text="Search",width=25,command=call,bg="#3B82F6",fg="#FFFFFF",font=("Segoe UI", 11)).grid(column=1,row=3,pady=15,sticky="ew")
+    tk.Button(frm,text="Quit",command=root.destroy,bg="#3B82F6",fg="#FFFFFF",font=("Segoe UI", 11)).grid(column=0,row=4)
+    tk.Button(frm,text="Clear",command=clear,bg="#3B82F6",fg="#FFFFFF",font=("Segoe UI", 11)).grid(column=2,row=4)
+    tk.Label(frm,text="a",textvariable=summary,bg="#121212",fg="#E5E7EB",font=("Consolas", 10)).grid(column=0,row=6,sticky="ew",columnspan=3)
+    
+    root.mainloop()
 
 def main():
-    sp = input("speed")
-    cl_ = input("CL")
-    size_ = input("size")
-    ram1 = Ram(sp,cl_,size_)
-    ram1.price_lookup()
+    gui()
 
 
 if __name__ == "__main__":
